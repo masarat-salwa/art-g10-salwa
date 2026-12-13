@@ -519,3 +519,30 @@ footer>img{width:34px!important;height:34px!important;padding:0!important}
   .hero h1{color:#3B0764!important;text-shadow:none}
   .hero h1 .hl{color:#7C3AED!important;-webkit-text-fill-color:#7C3AED;text-shadow:none}
 }
+
+/* خطة توزيع المنهج */
+.plan-t{color:var(--mut);margin:.2em 0 .6em}
+.plan-meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:12px;font-size:.95em}
+.plan-meta span{background:var(--alab);border:1px solid var(--line);border-radius:10px;padding:2px 10px}
+.plan-wrap{max-width:100%;overflow-x:auto}
+.plan-tbl{width:100%;border-collapse:collapse;font-size:.95em}
+.plan-tbl th,.plan-tbl td{border:1px solid var(--line);padding:10px;vertical-align:top;text-align:right;overflow-wrap:anywhere}
+.plan-tbl th{background:#E5E7EB;color:var(--navy)}
+.plan-tbl ul{margin:.2em 0;padding-inline-start:1.2em}
+.plan-h{color:#DC2626;font-weight:800;text-decoration:underline}
+.plan-f{color:#DC2626;font-weight:700;margin-top:6px}
+.plan-d{color:#2563EB;font-weight:700;margin-top:6px}
+.plan-s{color:#16A34A;font-weight:700;text-decoration:underline;margin-top:4px}
+.plan-r{color:#DC2626;margin-top:4px}
+.plan-n{text-align:center!important;font-weight:800;white-space:nowrap}
+.plan-total td{font-weight:800;background:var(--alab)}
+.plan-g{margin-top:12px;font-size:.92em;color:var(--mut)}
+@media (max-width:760px){
+.plan-tbl,.plan-tbl tbody,.plan-tbl tr,.plan-tbl td{display:block;width:100%}
+.plan-tbl thead{display:none}
+.plan-tbl tr{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.plan-tbl td{border:0;border-bottom:1px dashed var(--line)}
+.plan-tbl td:last-child{border-bottom:0}
+.plan-tbl td[data-l]:not([data-l=""]):before{content:attr(data-l);display:block;font-weight:800;color:var(--navy);background:#E5E7EB;border-radius:8px;padding:0 8px;margin-bottom:4px;font-size:.9em}
+.plan-n{text-align:right!important}
+}
