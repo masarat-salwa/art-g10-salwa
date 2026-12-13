@@ -513,3 +513,9 @@ footer>img{width:34px!important;height:34px!important;padding:0!important}
 
 
 @media (max-width:760px){.hs.towers{height:36%!important}}
+
+/* الجوال 2026-12-13: عنوان الواجهة داكن ليكون مقروءاً على الخلفية البنفسجية الفاتحة */
+@media (max-width:768px){
+  .hero h1{color:#3B0764!important;text-shadow:none}
+  .hero h1 .hl{color:#7C3AED!important;-webkit-text-fill-color:#7C3AED;text-shadow:none}
+}
